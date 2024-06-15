@@ -1,11 +1,11 @@
-﻿using DurableFunction1.Model;
+﻿using CustomApprovalCheck.Model;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DurableFunction1.Services
+namespace CustomApprovalCheck.Services
 {
   public interface ITaskReporterFactory
   {

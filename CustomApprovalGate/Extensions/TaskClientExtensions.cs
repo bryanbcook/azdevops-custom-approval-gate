@@ -1,7 +1,7 @@
-﻿using DurableFunction1.Model;
+﻿using CustomApprovalCheck.Model;
 using Microsoft.TeamFoundation.DistributedTask.WebApi;
 
-namespace DurableFunction1.Extensions
+namespace CustomApprovalCheck.Extensions
 {
   internal static class TaskClientExtensions
   {

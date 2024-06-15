@@ -2,7 +2,7 @@ using Microsoft.Azure.Functions.Worker;
 using Microsoft.Azure.Functions.Worker.Http;
 using Microsoft.Extensions.Logging;
 
-namespace DurableFunction1.Functions
+namespace CustomApprovalCheck.Functions
 {
     public class AckFunction
     {

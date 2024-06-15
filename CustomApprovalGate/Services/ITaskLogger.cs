@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DurableFunction1.Services
+namespace CustomApprovalCheck.Services
 {
   public interface ITaskLogger
   {

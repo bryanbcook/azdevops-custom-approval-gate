@@ -1,6 +1,6 @@
-using DurableFunction1.Model;
-using DurableFunction1.Services;
-using DurableFunction1.Extensions;
+using CustomApprovalCheck.Model;
+using CustomApprovalCheck.Services;
+using CustomApprovalCheck.Extensions;
 using Microsoft.Azure.Functions.Worker;
 using Microsoft.Azure.Functions.Worker.Http;
 using Microsoft.DurableTask;
@@ -8,7 +8,7 @@ using Microsoft.DurableTask.Client;
 using Microsoft.Extensions.Logging;
 using Microsoft.TeamFoundation.DistributedTask.WebApi;
 
-namespace DurableFunction1.Functions
+namespace CustomApprovalCheck.Functions
 {
   public class DemoCheck
   {

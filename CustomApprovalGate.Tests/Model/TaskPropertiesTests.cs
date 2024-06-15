@@ -1,8 +1,7 @@
-using DurableFunction1.Model;
 using Shouldly;
 using System.Text.Json;
 
-namespace TestProject1.Model
+namespace CustomApprovalCheck.Model
 {
   public class TaskPropertiesTests
   {

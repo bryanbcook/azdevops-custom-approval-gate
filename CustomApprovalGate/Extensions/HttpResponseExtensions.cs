@@ -2,7 +2,7 @@
 using Microsoft.Azure.Functions.Worker.Http;
 using System.Net;
 
-namespace DurableFunction1.Extensions
+namespace CustomApprovalCheck.Extensions
 {
   public static class HttpResponseExtensions
   {

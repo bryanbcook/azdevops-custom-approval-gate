@@ -1,4 +1,4 @@
-﻿using DurableFunction1.Model;
+﻿using CustomApprovalCheck.Model;
 using Microsoft.TeamFoundation.DistributedTask.WebApi;
 using System;
 using System.Collections.Generic;
@@ -7,7 +7,7 @@ using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace DurableFunction1.Services
+namespace CustomApprovalCheck.Services
 {
   internal class TaskReporter : ITaskReporter
   {

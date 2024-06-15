@@ -1,9 +1,9 @@
-﻿using DurableFunction1.Extensions;
-using DurableFunction1.Model;
+﻿using CustomApprovalCheck.Extensions;
+using CustomApprovalCheck.Model;
 using Microsoft.TeamFoundation.DistributedTask.WebApi;
 using System.Text;
 
-namespace DurableFunction1.Services
+namespace CustomApprovalCheck.Services
 {
   internal class TaskLogger : ITaskLogger
   {

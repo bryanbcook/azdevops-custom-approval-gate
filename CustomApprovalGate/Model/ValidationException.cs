@@ -1,4 +1,4 @@
-﻿namespace DurableFunction1.Model
+﻿namespace CustomApprovalCheck.Model
 {
   public class ValidationException : Exception
   {

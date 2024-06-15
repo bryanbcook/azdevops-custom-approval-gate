@@ -1,7 +1,7 @@
 ﻿using Microsoft.Azure.Functions.Worker.Http;
 using System.Text.Json.Serialization;
 
-namespace DurableFunction1.Model
+namespace CustomApprovalCheck.Model
 {
   public class TaskProperties
   {
