@@ -44,7 +44,8 @@ namespace CustomApprovalCheck.Functions
         // request was acknowleged. The response contains callback urls that can
         // optionally be used to monitor status using the Async Http pattern, however
         // Azure DevOps only processes the 200 response and ignores the callback urls.
-        return await client.CreateCheckStatusResponseAsync(req, instanceId).ConfigureAwait(false);
+        //return await client.CreateCheckStatusResponseAsync(req, instanceId).ConfigureAwait(false);
+        return req.CreateResponse(System.Net.HttpStatusCode.OK);
       }
       catch (ValidationException vex)
       {
